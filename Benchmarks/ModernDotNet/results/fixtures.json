@@ -1,0 +1,47 @@
+[
+  {
+    "file": "logs-1048576.bin",
+    "bytes": 1048576,
+    "sha256": "2d28a7cf32130be62f5d6b29c227ec09cefa283b4405032ac2fc6c0e560316c5"
+  },
+  {
+    "file": "logs-65536.bin",
+    "bytes": 65536,
+    "sha256": "17736aa3c197c83213652dd803e65489b15265504f2a68a7d9aad976c1185598"
+  },
+  {
+    "file": "logs-8388608.bin",
+    "bytes": 8388608,
+    "sha256": "d04ab914d6796cea92a25d7ae1dc8d4306cad60f0f22bab4a3c9b91d2b53df4d"
+  },
+  {
+    "file": "random-1048576.bin",
+    "bytes": 1048576,
+    "sha256": "ba48c033547ece0b751c182b8a681cdaef29971e88c94aa029fad86233cdfb40"
+  },
+  {
+    "file": "random-65536.bin",
+    "bytes": 65536,
+    "sha256": "bea8b451fc9b393e5cfe458cbc1532d2d02cbf16acbf0645425960428a85a386"
+  },
+  {
+    "file": "random-8388608.bin",
+    "bytes": 8388608,
+    "sha256": "0d7cf1d2830e2b4e5ee581fd1735241ca7ad06880a287d0c1d7190ca96f5184c"
+  },
+  {
+    "file": "topk-10000.bin",
+    "bytes": 40000,
+    "sha256": "e84990062b7bd2a3f1978349eba4f6cae2d75854cc95f52e7d82bc59fc42191b"
+  },
+  {
+    "file": "topk-100000.bin",
+    "bytes": 400000,
+    "sha256": "0979dca6eee2b131e6056acfa64ebf5a2f68c1587d7ee9f670c0f6ec7299f1e4"
+  },
+  {
+    "file": "topk-1000000.bin",
+    "bytes": 4000000,
+    "sha256": "385df9a8f4746d492600f00e4ffe2b6b06223ee865622e9f36862c7914622e71"
+  }
+]
