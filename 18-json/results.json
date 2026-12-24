@@ -1,0 +1,487 @@
+{
+  "machine": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "sdk": "11.0.100",
+  "records": [
+    {
+      "runtime": "3.13.15",
+      "iterations": 32,
+      "samples_ms": [
+        3.8960906258580508,
+        3.667400000267662,
+        3.3348781253152993,
+        3.4258406249136897,
+        3.365459375345381
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "python",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 32,
+      "samples_ms": [
+        6.861525,
+        6.909859375,
+        6.759328125,
+        4.6913125,
+        2.715028125
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "dotnet",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 2,
+      "samples_ms": [
+        76.82265,
+        77.0895,
+        81.3474,
+        80.8402,
+        55.5418
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "dotnet",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 4,
+      "samples_ms": [
+        32.79277500405442,
+        39.74690000177361,
+        33.60850000171922,
+        35.96174999256618,
+        30.961650001700036
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "python",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 1,
+      "samples_ms": [
+        367.1029999968596,
+        354.7483999864198,
+        350.0756999710575,
+        364.7548999870196,
+        367.4491999554448
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "python",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 1,
+      "samples_ms": [
+        421.1691,
+        214.0544,
+        234.0094,
+        212.8442,
+        250.897
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "dotnet",
+      "round": 1,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 32,
+      "samples_ms": [
+        5.4592875,
+        7.299628125,
+        6.53483125,
+        6.8913625,
+        4.663015625
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "dotnet",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 32,
+      "samples_ms": [
+        3.376087499418645,
+        3.435246875596931,
+        3.6649968751589768,
+        3.5672437497851206,
+        3.5515156250767177
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "python",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 4,
+      "samples_ms": [
+        40.77619999588933,
+        37.9566000046907,
+        37.54657501121983,
+        42.43365000002086,
+        35.828674997901544
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "python",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 2,
+      "samples_ms": [
+        80.43915,
+        66.523,
+        68.9334,
+        55.12455,
+        39.3612
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "dotnet",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 1,
+      "samples_ms": [
+        262.9418,
+        249.9741,
+        192.8544,
+        173.6703,
+        241.4294
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "dotnet",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 1,
+      "samples_ms": [
+        430.3531999466941,
+        424.36699999962,
+        453.0549999908544,
+        391.5671000140719,
+        398.21340003982186
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "python",
+      "round": 2,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 32,
+      "samples_ms": [
+        3.992453124737949,
+        3.7489749993255828,
+        3.7671500012947945,
+        3.721534374562907,
+        3.6689312491944293
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "python",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 32,
+      "samples_ms": [
+        6.293090625,
+        6.320771875,
+        8.0016125,
+        6.47230625,
+        6.417071875
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "dotnet",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 2,
+      "samples_ms": [
+        55.8782,
+        64.78345,
+        63.3739,
+        67.6881,
+        81.3776
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "dotnet",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 4,
+      "samples_ms": [
+        37.617750000208616,
+        35.39659999660216,
+        35.577975009800866,
+        37.03852499893401,
+        40.400024998234585
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "python",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 1,
+      "samples_ms": [
+        392.7626999793574,
+        442.1666999696754,
+        486.6636000224389,
+        373.99019999429584,
+        400.43330000480637
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "python",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 1,
+      "samples_ms": [
+        256.2969,
+        227.7156,
+        256.7317,
+        232.2032,
+        301.143
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "dotnet",
+      "round": 3,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 32,
+      "samples_ms": [
+        6.352171875,
+        6.06834375,
+        7.468209375,
+        6.053634375,
+        3.582246875
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "dotnet",
+      "round": 4,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 32,
+      "samples_ms": [
+        3.3553531266079517,
+        3.249590625273413,
+        3.320215624626144,
+        3.498934374874807,
+        3.1382781235151924
+      ],
+      "validation": {
+        "bytes": 57954,
+        "sha256": "ab4cacbadfa9a1fd7bd9913f7c121a3b2b93afb840371e043156a04c884fed0e"
+      },
+      "workload": "json",
+      "size": 1000,
+      "runtime_key": "python",
+      "round": 4,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 4,
+      "samples_ms": [
+        38.726900005713105,
+        39.8711000016192,
+        33.850624997285195,
+        38.71254999830853,
+        35.79877498850692
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "python",
+      "round": 4,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 2,
+      "samples_ms": [
+        75.0276,
+        73.61125,
+        74.93785,
+        78.83985,
+        61.72555
+      ],
+      "validation": {
+        "bytes": 591054,
+        "sha256": "611d96f78e01b06b6cc9079893dd3b04c8059f3c2e4942abffe0b1882f457725"
+      },
+      "workload": "json",
+      "size": 10000,
+      "runtime_key": "dotnet",
+      "round": 4,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "iterations": 1,
+      "samples_ms": [
+        256.5054,
+        229.7051,
+        254.9543,
+        242.5785,
+        308.8276
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "dotnet",
+      "round": 4,
+      "fixture_bytes": 0
+    },
+    {
+      "runtime": "3.13.15",
+      "iterations": 1,
+      "samples_ms": [
+        420.68310000468045,
+        381.3823999953456,
+        406.7442000377923,
+        398.7112999893725,
+        414.74079998442903
+      ],
+      "validation": {
+        "bytes": 6011117,
+        "sha256": "4a9be518135112e90a750ab99c3edf455253a9c5e23e9a6de6401e06aa8ca4e2"
+      },
+      "workload": "json",
+      "size": 100000,
+      "runtime_key": "python",
+      "round": 4,
+      "fixture_bytes": 0
+    }
+  ]
+}
