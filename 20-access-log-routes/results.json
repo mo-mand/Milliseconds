@@ -1,0 +1,507 @@
+{
+  "created_at": "2026-12-25T16:01:11.482500+00:00",
+  "machine": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.13.15",
+  "dotnet_sdk": "11.0.100",
+  "method": "In-memory access-log route aggregation; fixture reads outside timing; 4 fresh processes \u00d7 5 warmed batches per language and case",
+  "fixtures": {
+    "10000": {
+      "file": "routes-10000.log",
+      "rows": 10000,
+      "bytes": 902700
+    },
+    "100000": {
+      "file": "routes-100000.log",
+      "rows": 100000,
+      "bytes": 9033052
+    },
+    "500000": {
+      "file": "routes-500000.log",
+      "rows": 500000,
+      "bytes": 45167819
+    }
+  },
+  "records": [
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "10000",
+      "iterations": 64,
+      "samples_ms": [
+        2.4101875,
+        2.5603609375,
+        2.445240625,
+        2.47778125,
+        2.3757265625
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "dotnet",
+      "case": "10000",
+      "process": 1
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "10000",
+      "iterations": 16,
+      "samples_ms": [
+        9.832931253185961,
+        11.365537502570078,
+        11.704149997967761,
+        11.216706247068942,
+        10.92441249784315
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "python",
+      "case": "10000",
+      "process": 1
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "10000",
+      "iterations": 16,
+      "samples_ms": [
+        11.953337503655348,
+        11.409799997636583,
+        11.522812499606516,
+        11.629981250735,
+        10.789868749270681
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "python",
+      "case": "10000",
+      "process": 2
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "10000",
+      "iterations": 64,
+      "samples_ms": [
+        3.0233109375,
+        3.0449453125,
+        3.0567953125,
+        3.1630234375,
+        2.98053125
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "dotnet",
+      "case": "10000",
+      "process": 2
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "10000",
+      "iterations": 64,
+      "samples_ms": [
+        2.5172515625,
+        2.3290640625,
+        3.16430625,
+        2.6554703125,
+        2.3298390625
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "dotnet",
+      "case": "10000",
+      "process": 3
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "10000",
+      "iterations": 16,
+      "samples_ms": [
+        13.222987494373228,
+        11.57499374676263,
+        13.329424997209571,
+        10.847749996173661,
+        12.091600001440383
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "python",
+      "case": "10000",
+      "process": 3
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "10000",
+      "iterations": 16,
+      "samples_ms": [
+        12.395587502396666,
+        11.413612504838966,
+        13.014225005463231,
+        15.754106250824407,
+        12.858218746259809
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "python",
+      "case": "10000",
+      "process": 4
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "10000",
+      "iterations": 64,
+      "samples_ms": [
+        2.488684375,
+        2.3668953125,
+        2.39936875,
+        2.373584375,
+        2.3826328125
+      ],
+      "validation": {
+        "rows": 10000,
+        "routes": 128,
+        "sha256": "A57A15182C3030C79EFC4FBD649DD6AB2B78F086CBC897BFBD490E3FDD468F27"
+      },
+      "language": "dotnet",
+      "case": "10000",
+      "process": 4
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "100000",
+      "iterations": 1,
+      "samples_ms": [
+        135.71870001032948,
+        112.06479999236763,
+        104.71350001171231,
+        98.42509997542948,
+        109.44709996692836
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "python",
+      "case": "100000",
+      "process": 1
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "100000",
+      "iterations": 4,
+      "samples_ms": [
+        30.03765,
+        29.9778,
+        28.8543,
+        34.431925,
+        30.170575
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "dotnet",
+      "case": "100000",
+      "process": 1
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "100000",
+      "iterations": 4,
+      "samples_ms": [
+        30.612825,
+        29.58115,
+        30.870125,
+        33.3794,
+        28.749625
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "dotnet",
+      "case": "100000",
+      "process": 2
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "100000",
+      "iterations": 2,
+      "samples_ms": [
+        102.74244996253401,
+        109.10439997678623,
+        99.8895499506034,
+        104.34605000773445,
+        103.50710002239794
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "python",
+      "case": "100000",
+      "process": 2
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "100000",
+      "iterations": 1,
+      "samples_ms": [
+        105.40610004682094,
+        102.36449993681163,
+        98.29849994275719,
+        99.81559996958822,
+        102.78219997417182
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "python",
+      "case": "100000",
+      "process": 3
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "100000",
+      "iterations": 4,
+      "samples_ms": [
+        29.531725,
+        29.30185,
+        31.226025,
+        34.350675,
+        25.6119
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "dotnet",
+      "case": "100000",
+      "process": 3
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "100000",
+      "iterations": 4,
+      "samples_ms": [
+        29.872825,
+        27.172225,
+        28.819775,
+        22.31515,
+        32.00005
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "dotnet",
+      "case": "100000",
+      "process": 4
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "100000",
+      "iterations": 1,
+      "samples_ms": [
+        131.82500004768372,
+        117.76249995455146,
+        115.77579996082932,
+        116.72169994562864,
+        150.8826999925077
+      ],
+      "validation": {
+        "rows": 100000,
+        "routes": 128,
+        "sha256": "BA6DBF9C5FB77F5E0AB9B2E75F930E1A11BC3CDC7705B33C1641EE7180A41583"
+      },
+      "language": "python",
+      "case": "100000",
+      "process": 4
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        167.3272,
+        151.8189,
+        156.6659,
+        166.9444,
+        163.9745
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "dotnet",
+      "case": "500000",
+      "process": 1
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        584.7207000479102,
+        530.9745999984443,
+        561.8282000068575,
+        561.9299999671057,
+        578.4928000066429
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "python",
+      "case": "500000",
+      "process": 1
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        506.14569999743253,
+        525.1819000113755,
+        568.1003999197856,
+        545.8748999517411,
+        571.1637999629602
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "python",
+      "case": "500000",
+      "process": 2
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "500000",
+      "iterations": 4,
+      "samples_ms": [
+        29.1848,
+        29.975425,
+        27.977525,
+        29.847525,
+        30.4327
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "dotnet",
+      "case": "500000",
+      "process": 2
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "500000",
+      "iterations": 4,
+      "samples_ms": [
+        29.266025,
+        28.64255,
+        29.78785,
+        28.2653,
+        28.1017
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "dotnet",
+      "case": "500000",
+      "process": 3
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        553.1886999960989,
+        501.5028999187052,
+        542.5349000142887,
+        587.4621000839397,
+        558.0032001016662
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "python",
+      "case": "500000",
+      "process": 3
+    },
+    {
+      "runtime": "3.13.15",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        578.0196000123397,
+        597.9893000330776,
+        570.7210999680683,
+        582.5824999483302,
+        574.4873000076041
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "python",
+      "case": "500000",
+      "process": 4
+    },
+    {
+      "runtime": ".NET 11.0.0",
+      "case_name": "500000",
+      "iterations": 1,
+      "samples_ms": [
+        144.7349,
+        158.3316,
+        145.9381,
+        176.2985,
+        164.4154
+      ],
+      "validation": {
+        "rows": 500000,
+        "routes": 128,
+        "sha256": "DFBEE80D625F98ADBC73A0264E93BA2BA0EF88F061132AD03731058DA521F28F"
+      },
+      "language": "dotnet",
+      "case": "500000",
+      "process": 4
+    }
+  ]
+}

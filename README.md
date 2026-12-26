@@ -16,7 +16,7 @@ We rewrite the world's most popular code in **.NET** and measure exactly how muc
 
 ## 📦 What's in this repo
 
-16 C# benchmark projects. Projects 01–13 are standalone .NET 10 benchmarks with the following layout:
+20 benchmark projects. Projects 01–13 are standalone .NET 10 benchmarks with the following layout:
 
 ```
 XX-name/
@@ -29,7 +29,7 @@ XX-name/
 
 ---
 
-Projects 14–16 use a [shared .NET 11 runner](Benchmarks/ModernDotNet) with reproducible inputs and recorded timings.
+Projects 14–16 use a [shared .NET 11 runner](Benchmarks/ModernDotNet) with reproducible inputs and recorded timings. Projects 17–20 include standalone reproductions alongside their results.
 
 ## 🏆 Benchmarks
 
@@ -51,6 +51,7 @@ Projects 14–16 use a [shared .NET 11 runner](Benchmarks/ModernDotNet) with rep
 | 14 | [Top-K ranking](14-topk) | `PriorityQueue` | `heapq.nlargest` | **33.54× .NET** |
 | 15 | [Gzip compression](15-gzip) | `GZipStream` | `gzip.compress` | **6.73× .NET**, output size varies |
 | 16 | [SHA-256 hashing](16-sha256) | `SHA256.HashData` | `hashlib.sha256` | **1.07× Python** at 8 MiB |
+| 20 | [Access-log route counting](20-access-log-routes) | Span-based dictionary | `collections.Counter` | **5.93× .NET** |
 
 ---
 
